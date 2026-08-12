@@ -26,6 +26,12 @@ export default function App() {
           <Text style={styles.quote}>{quote}</Text>
           <Text style={styles.note}>กด re-render แล้วก็ยังไม่เปลี่ยน</Text>
         </View>
+
+          <Text style={styles.count}>จำนวนครั้งที่กด re-render: {count}</Text>
+          <TouchableOpacity style={styles.btn} onPress={() => { setCount(count + 1)}}>
+            <Text style={styles.text}>Re-render</Text>
+          </TouchableOpacity>
+
       </View>
     </View>
   );
