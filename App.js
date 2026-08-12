@@ -87,7 +87,7 @@ const styles = StyleSheet.create({
   btn: {
     paddingVertical: 13,
     paddingHorizontal: 15,
-    backgroundColor: colors.amber,
+    backgroundColor: colors.green,
     color: 'black',
     fontSize: 20,
     fontWeight: 'bold',
